@@ -6,6 +6,8 @@ This project addresses the need for a simple yet effective security solution cap
 
 By combining a Raspberry Pi 3 computer with motion sensors, a graphical interface for password entry, and a camera, the "Home Security System" provides an affordable and automated solution for protecting business or personal premises. This eliminates the need for constant surveillance and ensures a quick and adequate response to threats, minimizing the risk of break-ins and unauthorized access. <br>
 
+***
+
 Our wiki have two main branches:
 * [User guide](https://github.com/AnjaDj/Home-Security-System/wiki/User-guide)
 * Development
