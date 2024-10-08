@@ -1,4 +1,4 @@
-# Welcome to the Home-Security-System wiki!
+## Welcome to the Home-Security-System wiki!
 
 In today's business environment and with the rise of “smart” homes, building security has become one of the key aspects for protecting assets, employees, and confidential data. With the increasing number of unauthorized access and break-in incidents, there is a growing need for effective systems that can promptly detect and respond to potential threats. Traditional security systems often require the presence of security personnel or a complex infrastructure, which can be costly and difficult to maintain for small businesses or personal properties. <br>
 
