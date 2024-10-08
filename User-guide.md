@@ -8,6 +8,7 @@ After setting everything up, user can start user application.
 After starting user app, system is ready for usage and IR distance click sensor is ready to receive signals.
 When IR distance click "senses" movement, in this case, opening door, security system is activated and yellow LED lights up. After yellow LED lights up, user have 30 seconds to enter correct password to stop security protocol. <br><br>
 
+There are 3 work cases: <br>  
 *  If user enters wrong password, red LED lights up and buzzer starts buzzing, but user can still enter new password, if there is still time left. <br>
 * If user enters right password in period of 30 seconds, security protocol is stopped and system is deactivated. <br>
 * But, if user doesn't enter right password in 30 seconds, security protocol is activated, buzzer starts buzzing and camera takes picture of user.    
