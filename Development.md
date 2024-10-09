@@ -8,7 +8,7 @@ The main idea behind choosing this project topic was to cover the material learn
 
 This project includes the development of a security system for a business facility, which comprises the following components and functionalities:
 
-1. **Hardware Components:**
+- **Hardware Components:**
    1. Raspberry Pi 3B V1.2 as the central control unit.
    2. Door motion detection sensor (ADC12 click and converter).
    3. Buzzer (piezo speaker) that activates in case of failed access validation.
@@ -16,17 +16,17 @@ This project includes the development of a security system for a business facili
    5. Green LED light that activates upon correct entry of access credentials.
    6. Camera, to capture a photo in case of unauthorized access.
 
-2. **Software Functionalities:**
+- **Software Functionalities:**
    1. **Presence detection:** The sensor detects the presence of a person upon entry into the facility.
    2. **Password validation:** The user must enter the correct password within 30 seconds. Upon successful entry, the system deactivates.
    3. **Alarm activation:** If the user enters an incorrect password or does not enter it within the set time, the system activates an alarm and notifies the head of security via SMS or email.
    4. **Photo transmission:** A photo of the individual attempting unauthorized access is sent along with the message to the head of security.
 
-3. **Notification Interface:**
-   - SMS or email to notify the responsible person of a potential security incident.
+- **Notification Interface:**
+   1. SMS or email to notify the responsible person of a potential security incident.
 
-4. **Real-World Testing:**
-   - Testing functionalities in conditions similar to real-world scenarios (presence detection, password validation, alarm activation).
+- **Real-World Testing:**
+   1. Testing functionalities in conditions similar to real-world scenarios (presence detection, password validation, alarm activation).
 
 The project does not include:
 
@@ -35,3 +35,18 @@ The project does not include:
 - Integration with existing surveillance systems.
 
 The goal is to implement a basic security system that is flexible and can later be upgraded with additional functionalities to meet specific user needs.
+
+
+***
+
+### Technologies and Tools
+
+- **Development Tools:** <br>
+The central development tool is the Raspberry Pi 3B V1.2, whose GPIO pins are used for communication and system component connections. It enables hardware linking of modules and implementation of communication protocols at the physical layer. Other hardware components include LED diodes, a piezo buzzer, an ADC12 click sensor, and an ADC converter.
+
+- **Software Tools:** <br>
+The code is written in the C programming language. The integrated development environments used are Visual Studio Code and Notepad++ with a C language plugin. The compiler used is GCC (GNU Compiler Collection) version 12.2.0. The `gpio.h` library is used to facilitate working with GPIO pins. Interaction with the Raspberry Pi is conducted through the command line.
+
+- **Operating System:** <br>
+The installed operating system is 32-bit Raspbian, version 6.6.51.
+
