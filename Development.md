@@ -72,67 +72,15 @@ The system architecture aligns with the problem description—each component sho
 
 ### Components
 
-**Raspberry Pi 3B**  
-- **Processor**: ARM Cortex-A53, 64-bit quad-core processor.  
-  Clock Frequency: 1.2 GHz.  
-- **Memory**: 1 GB LPDDR2 SDRAM.  
-- **Storage**: microSD card for OS installation and data storage.  
-- **Ports**:  
-  - USB Ports: 4 x USB 2.0 ports.  
-  - HDMI: Standard HDMI for connecting to monitors and TVs.  
-  - Ethernet: 10/100 Mbps Ethernet port.  
-  - Audio: 3.5mm audio output.  
-- **Wireless Connection**:  
-  - Built-in Wi-Fi 802.11n.  
-  - Built-in Bluetooth 4.2 for connecting to wireless devices.  
-- **GPIO**: 40-pin GPIO header, compatible with previous models, for connecting various sensors and devices.  
-- **Operating System**: Supports Raspberry Pi OS (formerly known as Raspbian) but can run other Linux distributions like Ubuntu Mate, OSMC, LibreELEC, etc.
 
-**LED Red**  
-- 5 mm Red LED (Light Emitting Diode), a semiconductor component that emits light (red color) when current flows through it.  
-- **Characteristics**:  
-  - Voltage: Typically between 1.8V and 2.2V.  
-  - Current: Typically 20 mA.  
-  - **Application**: Error or unauthorized state signaling.
-
-**LED Yellow**  
-- 5 mm Yellow LED  
-- **Characteristics**:  
-  - Voltage: Typically between 2.0V and 2.5V.  
-  - Current: Typically 20 mA.  
-  - **Application**: Commonly used in traffic lights or as a warning indicator.
-
-**LED Green**  
-- 5 mm Green LED  
-- **Characteristics**:  
-  - Voltage: Typically between 2.0V and 3.5V.  
-  - Current: Typically 20 mA.  
-  - **Application**: Commonly used in various devices as a status indicator (indicating successful action).
-
-**ADC**  
-- ADC is a device that converts an analog signal to a digital signal.  
-- **Characteristics**:  
-  - Resolution: Expressed in bits (e.g., 8-bit, 10-bit, 12-bit).  
-  - Max Frequency: How quickly it can convert an analog signal.  
-  - **Application**: Used in projects where voltage, temperature, humidity, etc., need to be measured.
-
-**ADC12 Click**  
-- ADC12 Click is an additional board (click board) for Raspberry Pi or MikroBUS platforms that includes a 12-bit ADC (Analog-to-Digital Converter).  
-- **Characteristics**:  
-  - Resolution: 12 bits, enabling precise measurement.  
-  - Interface: Typically communicates over I2C or SPI.  
-  - **Application**: Commonly used to measure temperature, voltage, or other analog signals.
-
-**Buzzer**  
-- A buzzer is a device that produces sound when current flows through it.  
-- **Characteristics**:  
-  - Voltage: Typically operates at 5V.  
-  - Tone: Can produce various frequencies depending on operation mode (active or passive).  
-    - In this case: Active.  
-  - **Application**: Used in alarms, signaling, notifications, and other projects requiring sound production.
-
-**Passive Components**  
-- ~270Ω Resistors used to limit current in a pull-down configuration.
-
-**Wires (Jumpers)**  
-- Conductive components enabling proper system connection and operation.
+| Name               | Value   | Description                                                                                                                                           |
+|--------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Raspberry Pi 3B    | /       | **Processor:** ARM Cortex-A53 64-bit quad-core processor. Clock frequency: 1.2 GHz. <br> **Memory:** 1 GB LPDDR2 SDRAM. <br> **Storage:** microSD card slot for OS and data storage. <br> **Ports:** 4 x USB 2.0 ports, standard HDMI, 10/100 Mbps Ethernet, 3.5mm audio output.<br> **Wireless:** Built-in Wi-Fi 802.11n and Bluetooth 4.2. <br> **GPIO:** 40-pin header, compatible with previous models for sensor and device connections. <br> **OS Support:** Supports Raspberry Pi OS (formerly Raspbian) and other Linux distros like Ubuntu Mate, OSMC, LibreELEC, etc. |
+| Red LED            | 5 mm    | A red LED that emits light when current flows through it. <br> **Voltage:** Typically between 1.8V and 2.2V. <br> **Current:** Typically 20 mA. <br> **Use:** Indicates errors or prohibited states. |
+| Yellow LED         | 5 mm    | **Voltage:** Typically between 2.0V and 2.5V. <br> **Current:** Typically 20 mA. <br> **Use:** Commonly used in traffic lights or as a warning indicator. |
+| Green LED          | 5 mm    | **Voltage:** Typically between 2.0V and 3.5V. <br> **Current:** Typically 20 mA. <br> **Use:** Often used in various devices as a status indication (e.g., successful operation). |
+| ADC                | /       | ADC is a device that converts an analog signal to a digital signal. <br> **Resolution:** Expressed in bits (e.g., 8-bit, 10-bit, 12-bit). <br> **Max Frequency:** Indicates the speed of conversion. <br> **Use:** Used in projects requiring voltage, temperature, or humidity measurement. |
+| ADC12 Click        | /       | ADC12 Click is an add-on board for Raspberry Pi or MikroBUS platforms containing a 12-bit Analog-to-Digital Converter. <br> **Resolution:** 12-bit for precise measurement. <br> **Interface:** Communicates via I2C or SPI. <br> **Use:** Commonly used to measure temperature, voltage, or other analog signals. |
+| Buzzer             | /       | Buzzer is a device that produces sound when current passes through it. <br> **Voltage:** Typically operates at 5V. <br> **Tone:** Can produce various frequencies depending on operation mode (active or passive); <br> **Here:** Active. <br> **Use:** Used in alarms, signaling, and notification systems. |
+| Passive Components | ~270Ω   | Resistors used for current limiting, in a pull-down configuration.                                                                                   |
+| Wires              | /       | Conductive components that enable proper electrical connections within the system.                                                                   |
