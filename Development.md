@@ -65,3 +65,74 @@ The architecture diagram is shown in Figure 1.
 The central component is the Raspberry Pi, which connects all parts of the system. Communication occurs through GPIO pins (for the buzzer, LEDs, and ADC) using the I2C communication protocol (for the ADC). Control over the LEDs, buzzer, and ADC converter is managed through drivers, with each component’s functions and actions clearly defined. Since drivers operate in kernel space, it is necessary to implement user applications that communicate with the kernel. For this purpose, both combined and individual test applications have been implemented.
 
 The system architecture aligns with the problem description—each component should enable integration into the system while functioning as an independent (sub)unit.
+
+
+***
+
+
+### Components
+
+**Raspberry Pi 3B**  
+- **Processor**: ARM Cortex-A53, 64-bit quad-core processor.  
+  Clock Frequency: 1.2 GHz.  
+- **Memory**: 1 GB LPDDR2 SDRAM.  
+- **Storage**: microSD card for OS installation and data storage.  
+- **Ports**:  
+  - USB Ports: 4 x USB 2.0 ports.  
+  - HDMI: Standard HDMI for connecting to monitors and TVs.  
+  - Ethernet: 10/100 Mbps Ethernet port.  
+  - Audio: 3.5mm audio output.  
+- **Wireless Connection**:  
+  - Built-in Wi-Fi 802.11n.  
+  - Built-in Bluetooth 4.2 for connecting to wireless devices.  
+- **GPIO**: 40-pin GPIO header, compatible with previous models, for connecting various sensors and devices.  
+- **Operating System**: Supports Raspberry Pi OS (formerly known as Raspbian) but can run other Linux distributions like Ubuntu Mate, OSMC, LibreELEC, etc.
+
+**LED Red**  
+- 5 mm Red LED (Light Emitting Diode), a semiconductor component that emits light (red color) when current flows through it.  
+- **Characteristics**:  
+  - Voltage: Typically between 1.8V and 2.2V.  
+  - Current: Typically 20 mA.  
+  - **Application**: Error or unauthorized state signaling.
+
+**LED Yellow**  
+- 5 mm Yellow LED  
+- **Characteristics**:  
+  - Voltage: Typically between 2.0V and 2.5V.  
+  - Current: Typically 20 mA.  
+  - **Application**: Commonly used in traffic lights or as a warning indicator.
+
+**LED Green**  
+- 5 mm Green LED  
+- **Characteristics**:  
+  - Voltage: Typically between 2.0V and 3.5V.  
+  - Current: Typically 20 mA.  
+  - **Application**: Commonly used in various devices as a status indicator (indicating successful action).
+
+**ADC**  
+- ADC is a device that converts an analog signal to a digital signal.  
+- **Characteristics**:  
+  - Resolution: Expressed in bits (e.g., 8-bit, 10-bit, 12-bit).  
+  - Max Frequency: How quickly it can convert an analog signal.  
+  - **Application**: Used in projects where voltage, temperature, humidity, etc., need to be measured.
+
+**ADC12 Click**  
+- ADC12 Click is an additional board (click board) for Raspberry Pi or MikroBUS platforms that includes a 12-bit ADC (Analog-to-Digital Converter).  
+- **Characteristics**:  
+  - Resolution: 12 bits, enabling precise measurement.  
+  - Interface: Typically communicates over I2C or SPI.  
+  - **Application**: Commonly used to measure temperature, voltage, or other analog signals.
+
+**Buzzer**  
+- A buzzer is a device that produces sound when current flows through it.  
+- **Characteristics**:  
+  - Voltage: Typically operates at 5V.  
+  - Tone: Can produce various frequencies depending on operation mode (active or passive).  
+    - In this case: Active.  
+  - **Application**: Used in alarms, signaling, notifications, and other projects requiring sound production.
+
+**Passive Components**  
+- ~270Ω Resistors used to limit current in a pull-down configuration.
+
+**Wires (Jumpers)**  
+- Conductive components enabling proper system connection and operation.
