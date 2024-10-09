@@ -15,4 +15,5 @@ Our wiki have two main branches:
     2. [Project objective](https://github.com/AnjaDj/Home-Security-System/wiki/Development#project-scope) 
     3. [Technologies and tools](https://github.com/AnjaDj/Home-Security-System/wiki/Development#technologies-and-tools)
     4. [Architecture](https://github.com/AnjaDj/Home-Security-System/wiki/Development#architecture)
+    5. [Components](https://github.com/AnjaDj/Home-Security-System/wiki/Development#components)
 
