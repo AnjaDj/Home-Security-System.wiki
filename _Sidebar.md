@@ -7,7 +7,7 @@
     * [Architecture](https://github.com/AnjaDj/Home-Security-System/wiki/Development#architecture)
     * [Components](https://github.com/AnjaDj/Home-Security-System/wiki/Development#components)
     * [Detailed description of the system](https://github.com/AnjaDj/Home-Security-System/wiki/Development#detailed-description-of-the-system)
-    * [Implementation](https://github.com/AnjaDj/Home-Security-System/wiki/Development#implementation)
+    * [Implementation](https://github.com/AnjaDj/Home-Security-System/wiki/Implementation)
 
 
 
