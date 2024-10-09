@@ -1,5 +1,3 @@
-###  Implementation
-
 - **Rough Analysis**
 
 Drivers are implemented in the kernel. Their implementation consists of several common segments. Figure 3 shows the general process of implementation.
