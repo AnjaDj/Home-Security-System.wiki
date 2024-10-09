@@ -275,7 +275,7 @@ The function for taking a photograph after the alarm is activated is implemented
 >         }
 > 
 >         /*ako je povratna vrijednost fork() pozitivno, znaci da se nalazimo
-        u parent procesu i povratna vrijednost je PID child procesa
+>         u parent procesu i povratna vrijednost je PID child procesa
 >         */ 
 >         else if (pid > 0){
 >                 int status;
