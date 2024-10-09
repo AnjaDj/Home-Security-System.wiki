@@ -138,7 +138,7 @@ User interaction in the implemented system is at a low level. For the needs of t
 
 Figure 2 shows the system diagram, along with the connected components.
 
-
+![system](https://github.com/user-attachments/assets/1bc700d9-7dbb-4165-bedc-5cc0fbca9e61)
 
 *Figure 2. System in real life*
 
