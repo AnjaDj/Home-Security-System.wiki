@@ -10,5 +10,9 @@ By combining a Raspberry Pi 3 computer with motion sensors, a graphical interfac
 
 Our wiki have two main branches:
 * [User guide](https://github.com/AnjaDj/Home-Security-System/wiki/User-guide)
-* Development
+* [Development](https://github.com/AnjaDj/Home-Security-System/wiki/Development)
+    1. [Project scope](https://github.com/AnjaDj/Home-Security-System/wiki/Development#project-objective)
+    2. [Project objective](https://github.com/AnjaDj/Home-Security-System/wiki/Development#project-scope) 
+    3. [Technologies and tools](https://github.com/AnjaDj/Home-Security-System/wiki/Development#technologies-and-tools)
+    4. [Architecture](https://github.com/AnjaDj/Home-Security-System/wiki/Development#architecture)
 
