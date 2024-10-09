@@ -4,7 +4,7 @@
     * [Project scope](https://github.com/AnjaDj/Home-Security-System/wiki/Development#project-objective)
     * [Project objective](https://github.com/AnjaDj/Home-Security-System/wiki/Development#project-scope) 
     * [Technologies and tools](https://github.com/AnjaDj/Home-Security-System/wiki/Development#technologies-and-tools)
-    * [Architecture](https://github.com/AnjaDj/Home-Security-System/wiki/Development#architecture)
+    * [Architecture](https://github.com/AnjaDj/Home-Security-System/wiki/Architecture)
     * [Components](https://github.com/AnjaDj/Home-Security-System/wiki/Components)
     * [Detailed description of the system](https://github.com/AnjaDj/Home-Security-System/wiki/Detailed-Description-of-the-System)
     * [Implementation](https://github.com/AnjaDj/Home-Security-System/wiki/Implementation)
